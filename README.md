@@ -2,6 +2,19 @@
 
 A Digital Image Processing (DIP) project implemented in Python. It preprocesses an input image and applies **K-Means clustering** to group pixels by their intensity/color values, producing segmented images for different values of `K`.
 
+## Team Members
+
+1. Omar Yasser Ahmed Ali
+2. Marwan Mohamed Talaat Al-Nosany
+3. Marwan Mahmoud Mohamed
+4. Abdullah Yasser Elsayed Azmy
+5. Omar Mohamed Mohamed Ahmed
+6. Omar Mohamed El-Ghandour
+7. Fares Mohamed Salah
+8. Karim Samir Atef
+9. Ali Ibrahim Ali Salama
+10. Abdullah Mohamed Abdullah Mohamed
+
 ## Project features
 
 - Load color or grayscale images.
